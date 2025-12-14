@@ -1,0 +1,130 @@
+@font-face {
+    font-family: mantaya;
+    src: url(matanya-regular.otf);
+}
+@font-face {
+    font-family: mono;
+    src: url(MomoSans-Medium.ttf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    background: #fff;
+    font-family: mono;
+    scroll-behavior: smooth; /* THis is important for smooth scrolling while make a #link on anchor tag */
+    justify-content: center;
+}
+ul{
+    list-style: none;
+}
+body{
+    display: flex;
+}
+
+/* HEADER */
+header{
+    border-right: 1px solid #ccc;
+    border-left: 1px solid #ccc;
+    height: 100vh;
+}
+nav {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+.empty{
+    flex-grow: 1;
+}
+nav li{
+    border-bottom: 1px solid #ccc;
+}
+nav li:hover{
+    background: #ccc;
+    transition: .2s ease-in-out;
+}
+nav li a {
+    padding: 10px;
+    text-decoration: none;
+    color: black;
+    font-weight: 200;
+    text-align: left;
+    display: block;
+}
+nav h1{
+    font-size: 25px;
+    line-height: 1.1;
+    padding: 10px;border-bottom: 1px solid #ccc;
+}
+/* MAIN  */
+main{
+    overflow-y: scroll;
+    height: 100vh;
+    padding: 30px;
+    padding-top: 0;
+    max-width: 1270px;
+    text-align: justify;
+}
+h2{
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+}
+section, article{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+section{
+    margin: 30px 0px;
+}
+
+code{
+    background-color: #cccccc3a;
+    padding: 20px;
+    border-radius: 7px;
+    width: fit-content;
+}
+footer{
+    text-align: center;
+    font-size: .8rem;
+    padding: 20PX;
+    border-top: 1px solid #ccc;
+    h3{
+        opacity: .8;
+    }
+
+}
+.footer-mobile{
+    display: none;
+}
+.footer-pc{
+    display: block;
+    position: fixed;
+    right: 0%;
+    bottom: 0%;
+    background: #fff;
+    width: 100%;
+}
+
+
+@media (max-width:768px){
+    body{
+        flex-direction: column;
+    }
+    header{
+        height: auto;
+        overflow-y: scroll;
+        height: 140px;
+    }
+    section:first-child{
+    margin: 10px 0px;
+}
+    
+.footer-mobile{
+    display: none;
+}
+};
